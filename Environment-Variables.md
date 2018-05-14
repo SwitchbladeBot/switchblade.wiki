@@ -4,4 +4,4 @@
 | `PREFIX` | Yes | The bot's default prefix |
 | `EMBED_COLOR` | No | Default color for embeds|
 | `BOT_GUILD` | No | The bot's guild ID |
-| `DEVELOPER_ROLE` | No | Developer role inside of the bot's guild. Used for [developer commands](https://github.com/SwitchbladeBot/switchblade/tree/master/src/commands/developer) |
+| `DEVELOPER_ROLE` | No | Developer role ID inside of the bot's guild. Used for [developer commands](https://github.com/SwitchbladeBot/switchblade/tree/master/src/commands/developer) |
