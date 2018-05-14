@@ -3,3 +3,5 @@
 | `DISCORD_TOKEN` | Yes | The bot's Discord token. You can get one by creating a bot [here](https://discordapp.com/developers/applications/me)|
 | `PREFIX` | Yes | The bot's default prefix |
 | `EMBED_COLOR` | No | Default color for embeds|
+| `BOT_GUILD` | No | The bot's guild ID |
+| `DEVELOPER_ROLE` | No | Developer role inside of the bot's guild. Use for commands inside of the developer folder |
