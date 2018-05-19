@@ -13,3 +13,4 @@ This page is temporary. It'll be removed when we add the help command.
 | `s!dog` | Shows a dog! |
 | `s!invite` | Shows the link to invite Switchblade to your server |
 | `s!ping` | Checks to see if Switchblade is alive |
+| `s!spotify <track name>` | Links to a Spotify track |
