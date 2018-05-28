@@ -1,1 +1,1 @@
-Welcome to the switchblade wiki!
+Welcome to the Switchblade wiki! Everything documentation related is here.
