@@ -12,7 +12,7 @@
 | `LAVALINK_WSS_HOST` | Yes | Lavalink Websocket server host |
 | `LAVALINK_WSS_PORT` | Yes | Lavalink Websocket server port |
 | `LAVALINK_REST_HOST` | Yes | Lavalink REST server host |
-| `LAVALINK_REST_PORT` | NoYes | Lavalink REST server port |
+| `LAVALINK_REST_PORT` | Yes | Lavalink REST server port |
 | `LAVALINK_PASSWORD` | Yes | Lavalink server password |
 | `YOUTUBE_API_KEY` | No | [YouTube Data API v3 key](https://console.cloud.google.com/apis/credentials) |
 | `TWITCH_CLIENT_ID` | No | [Twitch Client ID](https://glass.twitch.tv/console/apps) |
