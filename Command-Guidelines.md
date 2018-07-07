@@ -1,6 +1,6 @@
 ### Use the [`SwitchbladeEmbed`](https://github.com/SwitchbladeBot/switchblade/blob/master/src/structures/SwitchbladeEmbed.js) class for generating embeds
 ```js
-message.channel.send(
+channel.send(
   new SwitchbladeEmbed(message.author)
     .setDescription('This is an embed!')
 )
