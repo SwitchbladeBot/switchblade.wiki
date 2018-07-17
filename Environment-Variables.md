@@ -16,3 +16,4 @@
 | `LAVALINK_PASSWORD` | No | Lavalink server password |
 | `YOUTUBE_API_KEY` | No | [YouTube Data API v3 key](https://console.cloud.google.com/apis/credentials) |
 | `TWITCH_CLIENT_ID` | No | [Twitch Client ID](https://glass.twitch.tv/console/apps) |
+| `GENIUS_API` | No | [Genius API key](https://genius.com/developers) |
