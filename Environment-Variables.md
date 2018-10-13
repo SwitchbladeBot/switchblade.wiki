@@ -8,7 +8,6 @@
 | `DEVELOPER_ROLE` | No | Developer role ID inside of the bot's guild. Used for [developer commands](https://github.com/SwitchbladeBot/switchblade/tree/master/src/commands/developer) |
 | `SPOTIFY_CLIENT_ID` | No | [Spotify Web API Client ID](https://beta.developer.spotify.com/documentation/web-api/) |
 | `SPOTIFY_CLIENT_SECRET` | No | [Spotify Web API Secret Key](https://beta.developer.spotify.com/documentation/web-api/) |
-| `TRIGGERED_TOKEN` | No | Triggered API token. You can get one with Erisse#7460 on Discord |
 | `LAVALINK_WSS_HOST` | No | Lavalink Websocket server host |
 | `LAVALINK_WSS_PORT` | No | Lavalink Websocket server port |
 | `LAVALINK_REST_HOST` | No | Lavalink REST server host |
@@ -17,3 +16,5 @@
 | `YOUTUBE_API_KEY` | No | [YouTube Data API v3 key](https://console.cloud.google.com/apis/credentials) |
 | `TWITCH_CLIENT_ID` | No | [Twitch Client ID](https://glass.twitch.tv/console/apps) |
 | `GENIUS_API` | No | [Genius API key](https://genius.com/developers) |
+| `CROWDIN_API_KEY` | No | Crowdin API Key |
+| `CROWDIN_PROJECT_ID` | No | ID of the Crowdin Project |
