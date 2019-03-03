@@ -11,4 +11,4 @@ git add . // to add your files to the git
 git commit "My commit"
 git push
 ```
-5. **Create your pull request:** After pushing your 100% standard code, you can now [create a pull request](https://github.com/SwitchbladeBot/switchblade/compare) selecting your branch or fork. Remember to describe in details what your change does or fixes, and remember to keep updated and change or answear our reviews.
+5. **Create your pull request:** After pushing your 100% standard code, you can now [create a pull request](https://github.com/SwitchbladeBot/switchblade/compare) selecting your branch or fork. Remember to describe in details what your change does or fixes, and remember to keep updated and change or answer our reviews.
