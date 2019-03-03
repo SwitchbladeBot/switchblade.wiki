@@ -1,4 +1,4 @@
-These variables are used for specific usages, like spotify command, web auth and etc. See the .env example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example).
+These variables are used for specific usages, like Spotify command, web auth and etc. See the .env example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example).
 
 | Variable | Required | Description |
 |:---:|:---:|:---:|
