@@ -1,4 +1,4 @@
-These variables are used for specific usages, like Spotify command, web auth and etc. See the .env example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example).
+These variables are used for specific usages, like Spotify command, web auth and so on. See the `.env` example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example).
 
 | Variable | Required | Description |
 |:---:|:---:|:---:|
@@ -7,8 +7,8 @@ These variables are used for specific usages, like Spotify command, web auth and
 | `LOGGING_CHANNEL_ID` | No | Channel ID for logging bot joins and leaves |
 | `DISCORD_TOKEN` | Yes | [Your Discord BOT TOKEN](https://discordapp.com/developers/applications/me)|
 | `EMBED_COLOR` | No | Default color in hex for embeds |
-| `LAVALINK_NODES` | No | Array of lavalink node, see example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example#L6) |
-| `MONGODB_URI` | No | Used to establish a connection with your mongodb database. (We recommend [mLab](https://mlab.com/) for development databases) |
+| `LAVALINK_NODES` | No | Array of Lavalink node, see example [here](https://github.com/SwitchbladeBot/switchblade/blob/dev/.env.example#L6) |
+| `MONGODB_URI` | No | Used to establish a connection with your MongoDB database. (We recommend [mLab](https://mlab.com/) for development databases) |
 | `PREFIX` | Yes | The bot's default prefix |
 | `SPOTIFY_CLIENT_ID` | No | [Spotify Web API Client ID](https://beta.developer.spotify.com/documentation/web-api/) |
 | `SPOTIFY_CLIENT_SECRET` | No | [Spotify Web API Secret Key](https://beta.developer.spotify.com/documentation/web-api/) |
