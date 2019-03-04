@@ -1,13 +1,13 @@
 # Command Guidelines
 
-#### Use the [`SwitchbladeEmbed`](https://github.com/SwitchbladeBot/switchblade/blob/master/src/structures/SwitchbladeEmbed.js) class for generating embeds
+#### Use the [`SwitchbladeEmbed`](https://github.com/SwitchbladeBot/switchblade/blob/master/src/structures/SwitchbladeEmbed.js) class for generating embeds.
 ```js
 channel.send(
   new SwitchbladeEmbed(message.author)
     .setDescription('This is an embed!')
 )
 ```
-#### Always use the default embed color (automatically provided by `SwitchbladeEmbed`)
+#### Always use the default embed color (automatically provided by `SwitchbladeEmbed`).
 
 ***
 
