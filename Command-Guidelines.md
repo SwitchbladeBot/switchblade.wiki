@@ -14,7 +14,7 @@ channel.send(
 #### Use `async` and `await` instead of `.then()` whenever possible. Example:
 
 ```js
-const snekfetch = require('snekfetch')
-const { body } = await snekfetch.get('https://api.switchblade.xyz/test')
+const fetch = require('node-fetch')
+const { body } = await fetch('https://api.switchblade.xyz/test')
 channel.send(body.message)
 ```
