@@ -25,6 +25,7 @@ These variables are used for specific usages, like Spotify command, web auth and
 | `STEAM_LADDER_API_KEY` | No | SteamLadder API key |
 | `TUMBLR_API_KEY` | No | Tumblr API key |
 | `LANGUAGELAYER_API_KEY` | No | [Language Layer](https://languagelayer.com/) API key |
+| `MERRIAM_WEBSTER_API_KEY` | No | [Merriam Webster](https://dictionaryapi.com/) API key | 
 | `DBL_WEBHOOK_SECRET` | No | DiscordBotList Webhook Secret |
 | `LASTFM_KEY` | No | Last.fm API key |
 | `KSOFT_KEY` | No | KSOFT API key | 
