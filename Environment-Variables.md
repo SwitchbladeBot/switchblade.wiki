@@ -34,3 +34,4 @@ These variables are used for specific usages, like Spotify command, web auth and
 | `CLIENT_ID` | No | Your Discord OAUTH client ID |
 | `CLIENT_SECRET` | No | Your Discord OAUTH secret token |
 | `REDIRECT_URI` | No | Your Discord OAUTH redirect URI |
+| `OWLBOT_KEY` | No | Owlbot API key |
